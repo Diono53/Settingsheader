@@ -1,0 +1,3 @@
+gh workflow run "Build APK"
+gh run watch
+gh run download -n SettingsHeaderBg-debug
